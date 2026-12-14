@@ -47,8 +47,7 @@ rec {
   # Use JSON as a logging format.
 
   # A string that can be used as commonHttpConfig to define a JSON-based log
-  # format and activate it for all virtual servers. The default logging format
-  # is also retained.
+  # format and activate it for all virtual servers.
   setup-json-log-format = ''
     # See http://nginx.org/en/docs/varindex.html,
     # e.g. content_type, or goip_ stuff.
@@ -80,6 +79,5 @@ rec {
       '"agent": "$http_user_agent"'
       '}';
     access_log /var/log/nginx/access_json.log json_format;
-    access_log /var/log/nginx/access.log;
   '';
 }
